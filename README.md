@@ -1,4 +1,16 @@
-# PetroVision 360 - Oil Leak Engine
+<div align="center">
+
+<img src="assets/hero-banner.svg" alt="PetroVision 360 - Oil Leak Engine" width="100%" />
+
+<br/>
+
+[![Model](https://img.shields.io/badge/Model-YOLO26s--seg%20(v4)-F59E0B?style=for-the-badge&logo=pytorch&logoColor=white)](docs/MODEL_CARD.md)
+[![Auto-Labeling](https://img.shields.io/badge/Masks-SAM%202.1-06B6D4?style=for-the-badge&logo=meta&logoColor=white)](docs/FULL_DOCUMENTATION.md)
+[![API](https://img.shields.io/badge/Service-FastAPI%20%7C%20WebSocket-10B981?style=for-the-badge&logo=fastapi&logoColor=white)](docs/API.md)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3B82F6?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](Dockerfile)
+
+</div>
 
 ## Live Demo
 
