@@ -4,8 +4,45 @@ PetroVision 360 Oil Leak Engine is a production-oriented computer vision service
 
 > This system does not replace pressure monitoring, gas detection, certified fire/leak instrumentation, or human inspection.
 
+## Live Demo
+
+### Processed demo videos
+
+The following media is stored relative to this project directory.
+
+#### Oil leak demo 1
+
+<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak/oil_leak.jpg" controls preload="metadata" width="850"></video>
+
+[Download/open oil_leak.mp4](outputs/processed/videos/oil_leak.mp4)
+
+[![Preview oil_leak.mp4](outputs/processed/videos/snapshots_oil_leak/oil_leak.jpg)](outputs/processed/videos/oil_leak.mp4)
+
+#### Oil leak demo 2
+
+<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak2.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak2/oil_leak.jpg" controls preload="metadata" width="850"></video>
+
+[Download/open oil_leak2.mp4](outputs/processed/videos/oil_leak2.mp4)
+
+[![Preview oil_leak2.mp4](outputs/processed/videos/snapshots_oil_leak2/oil_leak.jpg)](outputs/processed/videos/oil_leak2.mp4)
+
+#### Oil leak demo 3
+
+<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak3.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak3/oil_leak.jpg" controls preload="metadata" width="850"></video>
+
+[Download/open oil_leak3.mp4](outputs/processed/videos/oil_leak3.mp4)
+
+[![Preview oil_leak3.mp4](outputs/processed/videos/snapshots_oil_leak3/oil_leak.jpg)](outputs/processed/videos/oil_leak3.mp4)
+
+#### Water false-positive suppression demo
+
+<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/water_test.mp4" controls preload="metadata" width="850"></video>
+
+[Download/open water_test.mp4](outputs/processed/videos/water_test.mp4)
+
 ## Table of contents
 
+- [Live Demo](#live-demo)
 - [Overview and key capabilities](#overview-and-key-capabilities)
 - [System architecture](#system-architecture)
 - [Project structure](#project-structure)
@@ -611,34 +648,6 @@ python scripts/export_model.py --format engine --validate --data path/to/data.ya
 TensorRT engines are tied to the target GPU and TensorRT stack and are not portable across devices.
 
 ## Demo results and visual showcase
-
-### Processed demo videos
-
-The following media is stored relative to this project directory.
-
-#### Oil leak demo 1
-
-<video src="outputs/processed/videos/oil_leak.mp4" controls width="720"></video>
-
-[Download/open oil_leak.mp4](outputs/processed/videos/oil_leak.mp4)
-
-#### Oil leak demo 2
-
-<video src="outputs/processed/videos/oil_leak2.mp4" controls width="720"></video>
-
-[Download/open oil_leak2.mp4](outputs/processed/videos/oil_leak2.mp4)
-
-#### Oil leak demo 3
-
-<video src="outputs/processed/videos/oil_leak3.mp4" controls width="720"></video>
-
-[Download/open oil_leak3.mp4](outputs/processed/videos/oil_leak3.mp4)
-
-#### Water false-positive suppression demo
-
-<video src="outputs/processed/videos/water_test.mp4" controls width="720"></video>
-
-[Download/open water_test.mp4](outputs/processed/videos/water_test.mp4)
 
 ### Snapshot gallery: oil_leak
 
