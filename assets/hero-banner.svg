@@ -1,0 +1,184 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="100%" height="330">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A12"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#070C18"/>
+    </linearGradient>
+
+    <linearGradient id="oilGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="45%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+
+    <linearGradient id="cyberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="neonAmber" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="hudGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+      <circle cx="0" cy="0" r="1.2" fill="#38BDF8" fill-opacity="0.35"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="1192" height="322" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .scan-line {
+      animation: sweep 5.5s ease-in-out infinite;
+    }
+    .drop-float {
+      animation: floatY 3.2s ease-in-out infinite;
+      transform-origin: 165px 155px;
+    }
+    .ring-1 {
+      animation: ripple 3s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      transform-origin: 165px 160px;
+    }
+    .ring-2 {
+      animation: ripple 3s cubic-bezier(0.16, 1, 0.3, 1) 1.5s infinite;
+      transform-origin: 165px 160px;
+    }
+    .live-dot {
+      animation: pulseDot 1.6s ease-in-out infinite;
+    }
+    .title-glow {
+      animation: glowPulse 4s ease-in-out infinite;
+    }
+    @keyframes sweep {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(1060px); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes ripple {
+      0% { transform: scale(0.65); opacity: 0.85; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background & Grid -->
+    <rect x="4" y="4" width="1192" height="322" fill="url(#bgGrad)"/>
+    <rect x="4" y="4" width="1192" height="322" fill="url(#hudGrid)"/>
+
+    <!-- Ambient Radial Glows -->
+    <circle cx="170" cy="160" r="180" fill="#F59E0B" fill-opacity="0.08"/>
+    <circle cx="980" cy="120" r="220" fill="#06B6D4" fill-opacity="0.07"/>
+
+    <!-- Animated Laser Scanner -->
+    <g class="scan-line">
+      <rect x="20" y="4" width="90" height="322" fill="url(#scanBeam)"/>
+      <line x1="65" y1="4" x2="65" y2="326" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.7"/>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <path d="M 24 44 L 24 24 L 54 24" fill="none" stroke="#22D3EE" stroke-width="2.5" filter="url(#neonCyan)"/>
+    <path d="M 1176 44 L 1176 24 L 1146 24" fill="none" stroke="#22D3EE" stroke-width="2.5" filter="url(#neonCyan)"/>
+    <path d="M 24 286 L 24 306 L 54 306" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M 1176 286 L 1176 306 L 1146 306" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+
+    <!-- Left Animated Oil Detection Emblem -->
+    <circle cx="165" cy="160" r="76" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="165" cy="160" r="56" fill="none" stroke="#F59E0B" stroke-width="1.5" class="ring-1"/>
+    <circle cx="165" cy="160" r="56" fill="none" stroke="#22D3EE" stroke-width="1.2" class="ring-2"/>
+
+    <!-- Segmentation Bounding Reticle around Emblem -->
+    <path d="M 105 115 L 105 100 L 120 100 M 210 100 L 225 100 L 225 115 M 105 205 L 105 220 L 120 220 M 210 220 L 225 220 L 225 205"
+          fill="none" stroke="#10B981" stroke-width="2"/>
+
+    <!-- Floating Glowing Oil Droplet -->
+    <g class="drop-float" filter="url(#neonAmber)">
+      <path d="M 165 108 C 165 108 131 150 131 174 C 131 193 146 208 165 208 C 184 208 199 193 199 174 C 199 150 165 108 165 108 Z"
+            fill="url(#oilGrad)"/>
+      <path d="M 152 162 C 148 171 150 183 158 189" fill="none" stroke="#FEF9C3" stroke-width="3" stroke-linecap="round" stroke-opacity="0.85"/>
+    </g>
+
+    <!-- Main Header Content -->
+    <text x="275" y="88" font-family="'Courier New', monospace" font-size="14" font-weight="bold" fill="#22D3EE" letter-spacing="3.5">
+      PETROVISION-360 // INDUSTRIAL AI VISION MODULE
+    </text>
+
+    <text x="273" y="146" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="#F8FAFC" letter-spacing="0.5">
+      PetroVision 360
+    </text>
+
+    <text x="273" y="202" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="900" fill="url(#oilGrad)" filter="url(#neonAmber)" class="title-glow" letter-spacing="0.8">
+      Oil Leak Engine
+    </text>
+
+    <text x="275" y="240" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" fill="#94A3B8" letter-spacing="0.3">
+      Real-Time Petroleum &amp; Hydraulic Leak Segmentation • Water &amp; Human False-Alarm Suppression
+    </text>
+
+    <!-- Telemetry Status Pills -->
+    <g transform="translate(275, 260)">
+      <rect x="0" y="0" width="185" height="28" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.2"/>
+      <circle cx="16" cy="14" r="4.5" fill="#10B981" class="live-dot"/>
+      <text x="28" y="18.5" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#A7F3D0">
+        ENGINE v4 ACTIVE
+      </text>
+
+      <rect x="198" y="0" width="185" height="28" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-width="1.2"/>
+      <text x="214" y="18.5" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FDE68A">
+        MODEL: YOLO26s-seg
+      </text>
+
+      <rect x="396" y="0" width="190" height="28" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="1.2"/>
+      <text x="412" y="18.5" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#BAE6FD">
+        API: FastAPI :8001
+      </text>
+    </g>
+
+    <!-- Animated Bottom Energy Wave -->
+    <path fill="url(#cyberGrad)" fill-opacity="0.22"
+          d="M 0 305 Q 300 285 600 305 T 1200 305 L 1200 330 L 0 330 Z">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="
+          M 0 305 Q 300 285 600 305 T 1200 305 L 1200 330 L 0 330 Z;
+          M 0 305 Q 300 322 600 305 T 1200 305 L 1200 330 L 0 330 Z;
+          M 0 305 Q 300 285 600 305 T 1200 305 L 1200 330 L 0 330 Z
+        "/>
+    </path>
+  </g>
+
+  <!-- Outer Crisp Border -->
+  <rect x="4" y="4" width="1192" height="322" rx="18" ry="18" fill="none" stroke="#1E293B" stroke-width="2"/>
+</svg>
