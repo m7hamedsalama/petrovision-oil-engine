@@ -1,44 +1,12 @@
-﻿# PetroVision 360 - Oil Leak Engine
+# PetroVision 360 - Oil Leak Engine
+
+## Live Demo
+
+![Oil leak demo](outputs/processed/videos/oil_leak_preview.gif)
 
 PetroVision 360 Oil Leak Engine is a production-oriented computer vision service for detecting and segmenting petroleum/hydraulic leaks, pipe drips, and water in live RGB camera streams or uploaded media. It exposes a FastAPI HTTP/WebSocket API and is designed for decision support: an alarm is emitted only after a candidate is tracked over time and confirmed by persistence and/or growth.
 
 > This system does not replace pressure monitoring, gas detection, certified fire/leak instrumentation, or human inspection.
-
-## Live Demo
-
-### Processed demo videos
-
-The following media is stored relative to this project directory.
-
-#### Oil leak demo 1
-
-<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak/oil_leak.jpg" controls preload="metadata" width="850"></video>
-
-[Download/open oil_leak.mp4](outputs/processed/videos/oil_leak.mp4)
-
-[![Preview oil_leak.mp4](outputs/processed/videos/snapshots_oil_leak/oil_leak.jpg)](outputs/processed/videos/oil_leak.mp4)
-
-#### Oil leak demo 2
-
-<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak2.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak2/oil_leak.jpg" controls preload="metadata" width="850"></video>
-
-[Download/open oil_leak2.mp4](outputs/processed/videos/oil_leak2.mp4)
-
-[![Preview oil_leak2.mp4](outputs/processed/videos/snapshots_oil_leak2/oil_leak.jpg)](outputs/processed/videos/oil_leak2.mp4)
-
-#### Oil leak demo 3
-
-<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/oil_leak3.mp4" poster="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/snapshots_oil_leak3/oil_leak.jpg" controls preload="metadata" width="850"></video>
-
-[Download/open oil_leak3.mp4](outputs/processed/videos/oil_leak3.mp4)
-
-[![Preview oil_leak3.mp4](outputs/processed/videos/snapshots_oil_leak3/oil_leak.jpg)](outputs/processed/videos/oil_leak3.mp4)
-
-#### Water false-positive suppression demo
-
-<video src="https://github.com/PetroVision-360/PetroVision-AI-engine/raw/refs/heads/main/petrovision-oil-engine/outputs/processed/videos/water_test.mp4" controls preload="metadata" width="850"></video>
-
-[Download/open water_test.mp4](outputs/processed/videos/water_test.mp4)
 
 ## Table of contents
 
