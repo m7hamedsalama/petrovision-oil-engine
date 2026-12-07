@@ -1,0 +1,22 @@
+# Edge device (NVIDIA Jetson) with the Mercusys MC200 camera over RTSP.
+# Build the TensorRT engine ON the device first: python scripts/export_model.py --format engine
+model:
+  weights: app/models/weights/oil_leak_seg_v1.engine
+  device: "0"
+  half: true
+
+runtime:
+  idle_fps: 5
+  boost_fps: 10
+
+notifiers:
+  webhook:
+    timeout_s: 3
+    retries: 5
+
+cameras:
+  - id: cam-01
+    name: MC200 - pump area
+    source: rtsp://USER:PASSWORD@192.168.1.50:554/stream1   # override with OIL_CAMERA_SOURCE in .env
+    autostart: true
+    reconnect_seconds: 5

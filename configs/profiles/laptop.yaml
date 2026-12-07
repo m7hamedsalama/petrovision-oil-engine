@@ -1,0 +1,16 @@
+# Development on a laptop: webcam, CPU friendly, camera starts with the server.
+app:
+  log_level: DEBUG
+
+model:
+  device: auto
+
+runtime:
+  idle_fps: 3
+  boost_fps: 6
+
+cameras:
+  - id: cam-01
+    name: Laptop webcam
+    source: "0"
+    autostart: true

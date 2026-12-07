@@ -1,0 +1,14 @@
+# Runtime (API + live cameras). Python 3.10 - 3.12.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9      # file uploads
+pydantic>=2.7
+pyyaml>=6.0
+numpy>=1.26
+opencv-python>=4.9           # on Jetson use the OpenCV that ships with JetPack instead
+ultralytics>=8.4.0           # YOLO26 needs 8.4+; pulls torch
+
+# Optional
+# paho-mqtt>=2.0             # notifiers.mqtt.enabled: true
+# onnxruntime>=1.18          # run .onnx weights on CPU
+# openvino>=2024.0           # run OpenVINO weights on Intel CPU / iGPU

@@ -1,0 +1,15 @@
+# docker compose up --build    ->  http://localhost:8001/docs
+services:
+  oil-engine:
+    build: .
+    image: petrovision/oil-engine:1.0.0
+    container_name: petrovision-oil-engine
+    env_file: .env
+    environment:
+      OIL_PROFILE: ${OIL_PROFILE:-default}
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./app/models/weights:/app/app/models/weights:ro   # weights stay outside the image
+      - ./outputs:/app/outputs                            # events, snapshots, processed media
+    restart: unless-stopped

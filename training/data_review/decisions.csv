@@ -1,0 +1,130 @@
+id,stem,split,copies,n_inst,classes,decision,reason
+0,00EKC10AA102_jpg,train,2,2,"water,water",keep,"water puddle on gravel, tight"
+1,00EKC10AA103_jpg,train,2,3,"water,water,water",coarse,very large water polygons
+2,00EKD13AA304_jpg,test,1,1,water,unsure,single water polygon on brownish surface; model false alarm image
+3,00EKD13AA502_jpg,train,2,4,"water,water,water,water",coarse,huge water polygons
+4,00EKD13AA503_jpg,train,2,1,oil,unsure,"small oil polygon, liquid not visible"
+5,00EKE21AA001_jpg,train,2,3,"water,water,water",keep,small water puddles on grating
+6,00EKE21AA404_jpg,valid,1,5,"water,water,water,water,water",keep,"water strips along base, acceptable"
+7,00EKE21CL501_jpg,train,2,4,"water,water,water,water",keep,water on ground
+8,00EKE_jpg,train,2,1,water,keep,small water at base
+9,00EKR10BB001_jpg,train,2,2,"water,water",keep,water on deck under equipment
+10,00EKR10CL001_jpg,train,2,3,"water,water,water",keep,water on deck
+11,00GAF11AA005_jpg,train,2,1,water,wet,"wet insulation blanket, no puddle"
+12,00GAF12AA401_jpg,train,2,1,water,wet,droplets on insulation
+13,00GAF22AA002_jpg,train,2,2,"water,water",wet,wet insulation blankets
+14,00GAF22AA004_jpg,train,2,2,"water,water",wet,droplets on valve and pipe
+15,00GHC12AP001_jpg,valid,1,4,"oil,oil,oil,oil",keep,oil at pump base
+16,00GHC21AP001_jpg,train,2,2,"oil,oil",keep,oil under pump
+17,00GMG_jpg,train,2,2,"oil,oil",keep,oil pool around floor drain
+18,00GML51AP001_jpg,train,2,6,"oil,oil,oil,oil,oil,oil",keep,oil in pit
+19,00GNS20CT501_jpg,train,2,2,"oil,oil",unsure,"two large regions on brown surface, liquid unclear"
+20,00SGA13AP001_jpg,valid,1,6,"oil,oil,oil,oil,oil,oil",keep,oil in pit
+21,00UHX_jpg,valid,1,1,water,tiny_far,thin far water strip
+22,10BAB38_jpg,train,2,1,oil,unsure,tiny oil polygon at image corner
+23,10EKD11AA301_jpg,test,1,2,"water,oil",wrong,"oil polygon on red-brown band, water on blurred background"
+24,10EKD11AA504_jpg,test,1,7,"water,water,water,water,water,water,water",keep,small water puddles on gravel
+25,10EKD12AA004_jpg,train,2,2,"oil,water",unsure,"small far polygons, liquid not visible"
+26,10EKD12AA101_jpg,train,2,5,"water,water,water,water,water",wrong,water polygons on equipment surfaces
+27,10EKD12AA505_jpg,train,2,2,"oil,water",unsure,"oil on shiny surface, water on blanket"
+28,10EKD12CZ004_jpg,train,2,5,"water,water,water,water,water",keep,standing water in pit (coarse but real)
+29,10EKD13AA004_jpg,train,2,1,water,wet,wet insulation blanket
+30,10EKD13AA191_jpg,train,2,3,"water,water,water",keep,water puddles on ground
+31,10EKD13AA301_jpg,train,2,3,"water,water,water",keep,standing water in pit (coarse but real)
+32,10EKD13AA303_jpg,valid,1,3,"oil,oil,oil",unsure,"wet patches labelled oil, could be water"
+33,10EKD13CZ002_jpg,test,1,3,"oil,oil,oil",wrong,oil polygons cover orange pipe
+34,10EKD20AA192_jpg,train,2,2,"water,water",keep,water on ground
+35,10HS_jpg,train,2,0,,keep,"negative image, no labels"
+36,10LAC11BB081_JPG,train,2,1,oil,unsure,pinkish floor labelled oil
+37,10LAC11CP130_JPG,valid,1,3,"oil,oil,oil",wrong,oil polygons on wall and fitting
+38,10LCA11AA001_jpg,valid,1,2,"oil,oil",keep,dark oil stains in pit
+39,10LCA11AA002_jpg,valid,1,2,"oil,oil",keep,oil under pump
+40,10LCA11AA020_jpg,train,2,3,"oil,oil,oil",keep,oil puddles
+41,10LCA11AA404_jpg,train,2,6,"oil,oil,oil,oil,oil,oil",coarse,polygon covers valve wheel and floor
+42,10LCA11AA502_jpg,train,2,3,"oil,oil,oil",keep,oil on floor
+43,10LCA12AA001_jpg,train,2,1,oil,keep,oil at bottom
+44,10LCA12AA002_jpg,train,2,4,"oil,oil,oil,oil",keep,oil around pump
+45,10LCA12AA302_jpg,train,2,1,oil,keep,dark oil puddle
+46,10LCA12AA501_jpg,valid,1,4,"oil,oil,oil,oil",keep,oil on floor
+47,10LCA12AA502_jpg,train,2,3,"oil,oil,oil",keep,oil on floor
+48,10LCA13AA303_jpg,train,2,3,"oil,oil,oil",keep,oil on floor
+49,10LCA13AA501_jpg,valid,1,3,"oil,oil,oil",keep,oil on floor
+50,10LCA13AA502_jpg,train,2,4,"oil,oil,oil,oil",keep,oil on floor
+51,10LCA13AT001_jpg,train,2,5,"oil,oil,oil,oil,oil",keep,oil under pipe
+52,10LCA_jpg,valid,1,3,"oil,oil,oil",tiny_far,tiny polygons in wide scene
+53,10LCB11AA301_jpg,train,2,3,"oil,oil,oil",keep,oil at valve base
+54,10LCB11AA302_jpg,train,2,2,"oil,oil",keep,oil around valve
+55,10LCB11AP001_jpg,train,2,4,"oil,oil,oil,oil",unsure,small dark areas at frame edges
+56,10LCB12AA430_jpg,train,2,6,"oil,oil,oil,oil,oil,oil",wrong,polygons on dark background and pipe
+57,10LCB13AA301_jpg,valid,1,3,"oil,oil,oil",unsure,large dark floor region
+58,10LCB13AA430_jpg,train,2,2,"oil,oil",coarse,huge polygons on dark wall and floor
+59,10LCL11AA401_jpg,train,2,5,"oil,oil,oil,oil,oil",wrong,polygons on reddish floor and pink pipe
+60,10LCM10AA401_jpg,train,2,1,oil,keep,oil pool under pipe
+61,10LCM10AA402_jpg,train,2,2,"oil,oil",unsure,large dark ground regions
+62,10LCM10AA404_jpg,train,2,1,oil,keep,dark stain under valve
+63,10MAL65AA262_jpg,train,2,2,"oil,oil",keep,oil-soaked floor around pump
+64,10MAL65AA305_jpg,train,2,5,"oil,oil,oil,oil,oil",coarse,rectangular block polygons
+65,10MAL65AA401_jpg,train,2,4,"oil,oil,oil,oil",keep,oil-soaked floor
+66,10MAL65AP001_jpg,train,2,7,"oil,oil,oil,oil,oil,oil,oil",coarse,several block polygons
+67,10MAL65AP002_jpg,train,2,7,"oil,oil,oil,oil,oil,oil,oil",coarse,rectangular block polygons
+68,10MAX01CP002_JPG,train,2,1,oil,unsure,base plate labelled oil
+69,10MAX01CT001_jpg,train,2,2,"oil,oil",wrong,polygons cover pump body and wall
+70,10MAX05AA534_jpg,train,2,1,oil,keep,oil drip on equipment housing
+71,10MAX05AP001_jpg,train,2,3,"oil,oil,oil",keep,oil on base
+72,10MAX05AP002_jpg,valid,1,3,"oil,oil,oil",keep,oil on base
+73,10MAX05AP011_jpg,train,2,1,oil,keep,oil on base
+74,10MAX05BB001_jpg,train,2,1,oil,unsure,grating floor labelled oil
+75,10MAX05CL011_jpg,train,2,1,oil,keep,oily film on surface
+76,10MKC01_jpg,train,2,1,oil,tiny_far,small polygon at corner on gravel
+77,10MKW32AA071_JPG,test,1,1,oil,unsure,dark purple image
+78,10PAA12AT001_jpg,train,2,1,water,unsure,water on unclear surface
+79,10PAC12AA401_jpg,train,2,1,water,keep,water spot on ground
+80,10PA_jpg,train,2,5,"water,water,water,water,water",keep,small water puddles
+81,10PBE10AA003_jpg,train,2,3,"oil,oil,oil",coarse,polygons cover insulation
+82,10PBE10AA004_jpg,train,2,5,"oil,oil,oil,oil,oil",coarse,polygons cover equipment
+83,10PBE10AA101_jpg,train,2,4,"oil,oil,oil,oil",wrong,polygons on insulated parts
+84,10PBE10BB002_jpg,train,2,3,"water,oil,oil",keep,"standing water in pit, oil on floor"
+85,10PBE10CP001_jpg,valid,1,3,"oil,oil,oil",keep,liquid in basin
+86,10PBN11AA002_jpg,valid,1,3,"oil,oil,oil",wrong,pinkish wall labelled oil
+87,10PBN11AP001_jpg,train,2,1,oil,keep,oil stain around pump
+88,10PBN11AT001_jpg,train,2,1,oil,keep,oil stain around pump
+89,10PBN20CF501_jpg,train,2,4,"oil,oil,oil,oil",keep,oil at base
+90,10PGB12AP001_jpg,train,2,1,oil,keep,small oil under pump
+91,10PGB21AA401_jpg,train,2,1,oil,keep,oil at pipe end
+92,10P_jpg,valid,1,1,water,coarse,long far water strip
+93,10QFA12AA401_jpg,train,2,2,"oil,oil",unsure,dark image
+94,11HAC10AA402_jpg,train,2,2,"oil,oil",coarse,polygons over reddish floor and valve
+95,11HAD20AA402_jpg,test,1,1,oil,wrong,polygon on insulated pipe
+96,11HAH10_jpg,train,2,2,"oil,oil",unsure,dark floor region
+97,11HSW10AA004_jpg,train,2,5,"oil,oil,oil,oil,oil",coarse,rectangular oil polygons
+98,11HSW10AA008_jpg,train,2,2,"water,water",wet,droplets on pipe
+99,11HSW10AA009_jpg,train,2,2,"water,water",wet,droplets on pipe
+100,11HSW30AA011_jpg,valid,1,3,"oil,oil,oil",wrong,oil polygons on grating and insulation
+101,11HSW30AA401_jpg,train,2,4,"water,water,water,water",wrong,water polygons on equipment
+102,11LAB20AA403_jpg,train,2,3,"oil,water,water",wrong,water polygons on insulated pipe
+103,11LBA10AA307_jpg,train,1,3,"water,water,water",wrong,water polygons on valve and glove
+104,11LCA10_jpg,test,1,1,oil,conflict,same scene labelled oil in #104/#106 and water in #105
+105,11LCA_jpg,train,2,1,water,conflict,same scene labelled oil in #104/#106 and water in #105
+106,11LC_jpg,train,2,1,oil,conflict,same scene labelled oil in #104/#106 and water in #105
+107,11MBX2_jpg,train,2,2,"oil,oil",unsure,small far polygons
+108,12MBP10AA301_jpg,train,2,5,"water,water,water,water,water",wet,droplets on pipes
+109,12MBP10AA341_jpg,train,2,1,water,wet,droplets on pipe
+110,12MBX06CT101_jpg,test,1,4,"oil,oil,oil,oil",unsure,grey surface labelled oil
+111,12MBX22AA191_jpg,test,1,1,oil,keep,oil leaking down fitting
+112,12PGB28AA601_jpg,valid,1,4,"oil,oil,oil,oil",coarse,strip polygons along floor edges
+113,12PGB28AA603_jpg,train,2,3,"oil,oil,oil",coarse,strip polygons along floor edges
+114,12UBA02_jpg,train,2,2,"water,water",keep,water puddle on ground
+115,20EKC20AC001_JPG,test,1,3,"oil,oil,oil",unsure,far reddish ground
+116,20EKE21AA002_JPG,test,1,1,water,coarse,strip over gravel
+117,20EKE65AT401_JPG,test,1,2,"water,water",keep,water on ground
+118,20EKG10AA003_JPG,train,2,1,water,wrong,water polygon over pipe
+119,20EKG10CP501_JPG,train,2,1,oil,unsure,gravel labelled oil
+120,20EKT_jpg,train,2,1,oil,coarse,far strip over ground
+121,20HAH50AA407_jpg,train,2,3,"oil,oil,oil",unsure,small far polygons
+122,20HAH80AA404_jpg,train,2,3,"oil,oil,oil",unsure,polygon on pipe plus wet ground
+123,20HAH80AA405_jpg,train,2,1,oil,unsure,tiny polygon
+124,20HAH80AA406_jpg,train,2,2,"oil,oil",wrong,band across pipe
+125,20HAH80AA407_jpg,train,2,3,"oil,oil,oil",wrong,polygons on pipe and tag
+126,20HAN50AA404_jpg,train,2,1,oil,coarse,polygon covers valve and floor
+127,20HAN80AA403_jpg,valid,1,4,"oil,oil,oil,oil",coarse,huge polygons over valve and insulation
+128,20HS_jpg,train,2,2,"water,oil",unsure,tiny far polygons

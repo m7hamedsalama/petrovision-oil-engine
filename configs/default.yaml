@@ -1,0 +1,91 @@
+# PetroVision 360 - Oil Leak Engine: base configuration.
+# Profiles in configs/profiles/ override parts of this file (OIL_PROFILE=laptop | edge).
+# Environment variables override both (see .env.example).
+
+app:
+  name: PetroVision 360 - Oil Leak Engine
+  version: 1.0.0
+  host: 0.0.0.0
+  port: 8001
+  log_level: INFO
+  api_key: null                 # set OIL_API_KEY in .env to protect /api/v1 and /ws
+  cors_origins: ["*"]
+
+model:
+  weights: app/models/weights/oil_leak_seg_v4.pt   # YOLO26s-seg, fine-tuned on the cleaned data
+  imgsz: 640                    # tested 640 / 800 / 960 / 1280: 640 is best for this model
+  candidate_conf: 0.35          # low on purpose: the tracker removes the noise
+  device: auto                  # auto | cpu | 0
+  half: true                    # FP16 on GPU only
+  classes: [oil_leak, pipe_leak, water]   # same order as training
+  warmup: true
+
+person_filter:                  # ignore leak masks on people (hair, skin, clothes look like oil)
+  enabled: true
+  weights: yolo26n.pt           # COCO person detector, auto-downloaded on first run (~5 MB)
+  conf: 0.35
+  max_inside: 0.50              # drop a mask when >= 50 % of its box is inside a person box
+  pad: 0.05
+  hold_seconds: 1.0             # remember a person for 1 s (the detector can miss single frames)
+
+runtime:
+  idle_fps: 5                   # frames analysed per second when nothing is tracked
+  boost_fps: 10                 # while a candidate is being tracked
+  video_fps: 10                  # sampling rate for uploaded videos
+  min_area_px: 150              # ignore tiny blobs
+  jpeg_quality: 85
+  preview_fps: 10
+  show_debug: false             # false = the screen shows ONLY suspected (amber) and leak (red); true = everything
+
+tracker:
+  leak_classes: [oil_leak, pipe_leak]   # can raise an alarm; water never does
+  stain_classes: [old_stain]
+  persist_window: 8            # look at the last N analysed frames
+  persist_hits: 2               # seen in >= 8 of the last 10 -> suspected
+  suspect_conf: 0.47
+  confirm_seconds: 3           # suspected this long ...
+  growth_ratio: 1.15            # ... and grew 15% ...
+  confirm_conf: 0.65            # ... or mean confidence >= 0.70  -> leak
+  stain_seconds: 1800           # unchanged for 30 min -> old stain, ignored until it grows
+  stable_tolerance: 0.05
+  match_iou: 0.10
+  max_miss_seconds: 5
+  baseline_iou: 0.50
+
+alerts:
+  levels:
+    suspected: {severity: warning, color: "#FFC107", title: Suspected leak}
+    leak:      {severity: critical, color: "#D32F2F", title: Leak confirmed}
+  class_labels:
+    oil_leak: Oil leak
+    pipe_leak: Pipe leak / drip
+    water: Water
+
+storage:
+  outputs_dir: outputs          # events/, snapshots/, processed/, uploads/
+  max_upload_mb: 200
+  keep_events: 5000
+
+notifiers:
+  webhook:
+    enabled: false              # turned on automatically when OIL_BACKEND_WEBHOOK_URL is set
+    url: null
+    api_key: null
+    timeout_s: 5
+    retries: 3
+  mqtt:
+    enabled: false
+    host: 127.0.0.1
+    port: 1883
+    topic: petrovision/oil/{camera_id}/alerts
+
+cameras:
+  - id: cam-01
+    name: Laptop webcam
+    source: "0"                 # 0 = laptop webcam | rtsp://USER:PASS@IP:554/stream1 | path/to/video.mp4
+    autostart: false
+    reconnect_seconds: 3
+    rois: []                    # [] = whole frame. Example:
+    #  - name: pump-P101
+    #    polygon: [[400, 500], [900, 500], [900, 1000], [400, 1000]]
+    baseline_boxes: []          # known old stains [x1, y1, x2, y2], ignored unless they grow

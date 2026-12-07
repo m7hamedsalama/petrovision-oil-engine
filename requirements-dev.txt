@@ -1,0 +1,11 @@
+# Tests and lint only: no torch / ultralytics needed (the tests use a fake model).
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+pydantic>=2.7
+pyyaml>=6.0
+numpy>=1.26
+opencv-python>=4.9           # NOT the -headless build: it replaces cv2 and breaks windows
+httpx>=0.27                  # FastAPI TestClient
+pytest>=8.0
+ruff>=0.6

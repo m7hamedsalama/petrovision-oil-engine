@@ -1,0 +1,38 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Model weights: share them with a GitHub Release (see README, "Model weights")
+app/models/weights/*
+!app/models/weights/.gitkeep
+*.engine
+*.onnx
+*_openvino_model/
+
+# Runtime outputs (events, snapshots, uploads, processed media)
+!outputs/.gitkeep
+
+# Training artefacts and big media
+runs/
+datasets/
+*.zip
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+*.wav
+
+.venv/
+__pycache__/
+*.pyc
+
+*.pt
