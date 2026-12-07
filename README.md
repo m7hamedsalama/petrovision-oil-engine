@@ -4,6 +4,8 @@
 
 ![Oil leak demo](outputs/processed/videos/oil_leak_preview.gif)
 
+![Oil leak demo 2](outputs/processed/videos/oil_leak2_preview.gif)
+
 PetroVision 360 Oil Leak Engine is a production-oriented computer vision service for detecting and segmenting petroleum/hydraulic leaks, pipe drips, and water in live RGB camera streams or uploaded media. It exposes a FastAPI HTTP/WebSocket API and is designed for decision support: an alarm is emitted only after a candidate is tracked over time and confirmed by persistence and/or growth.
 
 > This system does not replace pressure monitoring, gas detection, certified fire/leak instrumentation, or human inspection.
